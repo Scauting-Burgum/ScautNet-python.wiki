@@ -7,4 +7,5 @@ ScautNet is a library to ease the implementation of socket based networking in P
 This is something we are currently working on!
 ## Which version of Python do I need?
 As far as we know, ScautNet-python works with any version above **Python 3.6**.
-[readme]: https://github.com/Scauting-Burgum/ScautNet-python#ScautNet-python "Read the readme"
+
+[readme]: https://github.com/Scauting-Burgum/ScautNet-python#scautnet-python "Read the readme"

@@ -18,7 +18,7 @@ The thread that processes data coming from the connection.
 The thread that processes data going to the connection.
 ### Requirements
 * Inherits from `threading.Thread`
-* A queue; `receiving_thread.queue`
+* A queue; `sending_thread.queue`
 # Implementation
 See (the following section of the readme)[1]
 

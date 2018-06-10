@@ -8,6 +8,8 @@ Creates a server with the provided hostname and port.
 * `port`; The port on which to host the server.
 ## `get_pipeline`
 Creates a pipeline with the provided socket.
+## `start`
+Starts the server.
 ## `kill`
 Kills the server and it's threads.
 ### Arguments

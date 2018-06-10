@@ -8,13 +8,19 @@ Creates a client with the provided hostname and port.
 * `port`; the port through which to connect to the server.
 ## `get_pipeline`
 Creates a pipeline for the client.
+## `push`
+Pushes the provided data into the client's pipeline.
+### Arguments
+* `data`; The data to be pushed into the client's pipeline.
+## `pull`
+Pulls data from the client's pipeline.
+### Arguments
+* `timeout`; If this timeout expires, `queue.Empty` will be raised. (Defaults to 1 second)
+### Raises
+* `queue.Empty`; If no data can be fetched before the timeout expires.
 ## `kill`
 Kills the client and it's pipeline.
 # Properties
-## `sending_queue`
-The queue which contains the data to be sent to the server.
-## `receiving_queue`
-The queue which contains the data that has been received from the server.
 ## `alive`
 Returns `True` if the client is running and `kill` hasn't been called.
 # Implementation

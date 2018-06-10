@@ -20,6 +20,6 @@ The thread that processes data going to the connection.
 * Inherits from `threading.Thread`
 * A queue; `sending_thread.queue`
 # Implementation
-See (the following section of the readme)[1]
+See [the following section of the readme](1)
 
 [1]: https://github.com/Scauting-Burgum/ScautNet-python#creating-the-common-code "Readme section on creating a filter"

@@ -9,4 +9,4 @@ Creates a new conversion filter.
 # Implementation
 See the [readme].
 
-[readme] https://github.com/Scauting-Burgum/ScautNet-python#scautnet-python "Readme"
+[readme]: https://github.com/Scauting-Burgum/ScautNet-python#scautnet-python "Readme"
